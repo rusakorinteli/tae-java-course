@@ -1,3 +1,5 @@
+/* @author <Rusa Korinteli> */
+
 package homework4;
 
 public class FizzBuzz {
